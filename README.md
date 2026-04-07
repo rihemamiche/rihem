@@ -1,5 +1,5 @@
 🌍 About Me
-  I am a geomatics student interested in GIS, remote sensing, and web development.
+   - I am a geomatics student interested in GIS, remote sensing, and web development.
 
 📚 Currently Learning
   - GitHub
@@ -8,7 +8,7 @@
   - geoweb
 
 💻 Current Projects
-  I am currently working on LULC in Manouba region (1985-2025).
+   - I am currently working on LULC in Manouba region (1985-2025).
 
 🛠️ Tech & Tools I Use
   - QGIS
