@@ -11,10 +11,10 @@
   I am currently working on LULC in Manouba region (1985-2025).
 
 🛠️ Tech & Tools I Use
-  -QGIS
-  -ArcMap
-  -Python (GeoPandas, Rasterio)  
-  -Google Earth Engine
+  - QGIS
+  - ArcMap
+  - Python (GeoPandas, Rasterio) 
+  - Google Earth Engine
 
 🎯 Favorite Hobbies
   - exploring new technologies
